@@ -1,0 +1,31 @@
+<config xmlns="http://tail-f.com/ns/config/1.0">
+    <profiles xmlns="https://curity.se/ns/conf/base">
+    <profile>
+    <id>oauth-dev</id>
+    <type xmlns:as="https://curity.se/ns/conf/profile/oauth">as:oauth-service</type>
+      <settings>
+      <authorization-server xmlns="https://curity.se/ns/conf/profile/oauth">
+      <client-store>
+      <config-backed>
+      <client>
+        <id>ws-fed-app</id>
+        <symmetric-key>data:text/plain;aes,v:S.aXdWRXRvUHAzS0Zka1JVNA==.Rj9YwSPzDbFjq9lU6xNzeg==.mCTe9rz5UG3Lj7kxZSO8VfCQMGswylIIPIzQsVOQKzC6K1icTekl7EUj5QsqfrE8Mh6wpLx0DpV17YFvhI38JA7wa0jxRmYNKrzwBoUGXC0=.xA9UqWOu7Q0JekC1MivkpwV8jviR-HLqeS6yHKdeqjM=</symmetric-key>
+        <redirect-uris>https://localhost:8443/apps/ws-federation-app/callback</redirect-uris>
+        <scope>openid</scope>
+        <scope>profile</scope>
+        <user-authentication>
+          <allowed-authenticators>username</allowed-authenticators>
+        </user-authentication>
+        <capabilities>
+          <code>
+          </code>
+        </capabilities>
+        <validate-port-on-loopback-interfaces>true</validate-port-on-loopback-interfaces>
+      </client>
+      </config-backed>
+      </client-store>
+      </authorization-server>
+      </settings>
+  </profile>
+  </profiles>
+</config>

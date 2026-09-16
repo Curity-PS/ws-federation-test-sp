@@ -1,0 +1,8 @@
+node_modules/
+# The self-signed key and certificate for the HTTPS listener, generated on first run
+tls/
+# Local environment overrides
+.env
+# Curity configuration exports dropped in for reference. They contain license keys, encrypted
+# client secrets, and keystore blobs, and must never be committed.
+entra-*
